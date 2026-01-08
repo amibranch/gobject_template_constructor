@@ -1,0 +1,14 @@
+{
+  "project_name": "test",
+  "class_prefix": "{{ cookiecutter.project_name }}",
+  "class_suffix": "widget",
+  "class_parent": "GObject",
+  "class_parent_type": "G_TYPE_OBJECT",
+  "with_private": true,
+  "with_properties": true,
+  "with_cleanup": true,
+  "with_constructor": true,
+  "with_copy": true,
+  "with_signal": false,
+  "author": "Anonymous"
+}
